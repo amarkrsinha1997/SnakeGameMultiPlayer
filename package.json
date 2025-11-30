@@ -1,0 +1,38 @@
+{
+  "name": "snake-game-multiplayer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Multiplayer Snake Game with React/Phaser3 frontend and Colyseus/Node.js backend",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "dev:ui": "pnpm --filter @snakegame/ui dev",
+    "dev:server": "pnpm --filter @snakegame/server dev",
+    "build:ui": "pnpm --filter @snakegame/ui build",
+    "build:server": "pnpm --filter @snakegame/server build",
+    "docker:dev": "docker compose -f docker/docker-compose.dev.yml up -d",
+    "docker:dev:down": "docker compose -f docker/docker-compose.dev.yml down",
+    "docker:prod": "docker compose -f docker/docker-compose.yml up -d",
+    "docker:prod:down": "docker compose -f docker/docker-compose.yml down",
+    "docker:logs": "docker compose -f docker/docker-compose.dev.yml logs -f",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "clean": "pnpm -r run clean && rm -rf node_modules"
+  },
+  "keywords": [
+    "snake",
+    "multiplayer",
+    "game",
+    "colyseus",
+    "phaser3",
+    "react",
+    "pwa"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.14.2"
+}
